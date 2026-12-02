@@ -22,7 +22,9 @@ ALLPocket（以下簡稱「本 App」）由 xHim1777 開發。本政策說明本
 
 ## 第三方錢包服務
 
-本 App 透過內嵌網頁提供下列第三方服務的存取：
+**ALLPocket 透過內嵌網頁顯示第三方錢包服務。這些網頁由各自的服務提供者營運，並非 ALLPocket 自行提供的網站。** 您在網頁中使用的功能及提供的資料，也涉及該服務提供者的處理。
+
+本 App 目前提供下列第三方服務的存取：
 
 - HalaPay：https://pay.halapla.net/
 - x50Pay：https://pay.x50.fun/
