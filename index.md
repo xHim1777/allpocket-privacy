@@ -36,7 +36,9 @@ ALLPocket（以下簡稱「本 App」）由 xHim1777 開發。本政策說明本
 
 ## 第三方技術與服務
 
-本 App 使用 Expo 提供的更新服務，以提供相容版本的更新。使用服務時可能涉及網路連線與技術資訊的處理；相關資料處理方式請參閱 [Expo 的隱私權政策](https://expo.dev/privacy)。
+舊版 ALLPocket（Android 版本代碼 2）使用 Expo Update 提供更新。使用該舊版時，更新服務可能接收裝置作業系統、隨機安裝識別碼、IP 位址，以及更新失敗或啟動錯誤相關資訊，用於提供更新及統計更新情況。Expo 依其服務政策處理這些資料；詳情請參閱 [Expo 的隱私權政策](https://expo.dev/privacy)及 [Expo Update 資料處理說明](https://docs.expo.dev/eas-update/store-privacy-declarations/)。
+
+Android 版本代碼 3 起已移除 Expo Update；安裝新版後，App 不再透過該服務檢查或下載更新。已安裝舊版的使用者在更新之前仍可能使用 Expo Update。
 
 ## 資料保存與刪除
 
